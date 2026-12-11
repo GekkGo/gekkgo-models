@@ -1,12 +1,15 @@
 {
-  "versionCode": 60,
-  "versionName": "0.33.5",
+  "versionCode": 61,
+  "versionName": "0.34.0",
   "apkUrl": "",
   "sha256": "",
   "bytes": 0,
-  "headline": "Sync now names the car that does not match",
+  "headline": "Which way your car is facing, December fuel prices and a smarter Gekk Voice",
   "notes": [
-    "Sync now says which car is not in the account's car list"
+    "The route screen asks which way your parked car is facing",
+    "December pump prices, and new months arrive without an update",
+    "Gekk Voice understands many more ways of asking",
+    "Fixes in search, sync, the car picker and dark mode"
   ],
-  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.33.5"
+  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.34.0"
 }

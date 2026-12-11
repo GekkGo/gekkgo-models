@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "month": "2026-12",
+  "updated": "2026-12-11",
+  "sources": [
+    {
+      "name": "UAE Fuel Price Committee, December 2026 prices (announced 30 Nov 2026)",
+      "url": "",
+      "fetched": "2026-12-11"
+    }
+  ],
+  "aed_per_litre": {
+    "S98": 3.28,
+    "S95": 3.16,
+    "E91": 3.09,
+    "DSL": 4.24
+  },
+  "aed_per_kwh": null,
+  "verified": true,
+  "ev_note": "EV charging price not set: PLACEHOLDER. Public charging tariffs vary by operator."
+}
