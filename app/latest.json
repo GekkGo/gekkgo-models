@@ -1,15 +1,13 @@
 {
-  "versionCode": 61,
-  "versionName": "0.34.0",
+  "versionCode": 62,
+  "versionName": "0.34.1",
   "apkUrl": "",
   "sha256": "",
   "bytes": 0,
-  "headline": "Which way your car is facing, December fuel prices and a smarter Gekk Voice",
+  "headline": "2027 cars and steadier wheels",
   "notes": [
-    "The route screen asks which way your parked car is facing",
-    "December pump prices, and new months arrive without an update",
-    "Gekk Voice understands many more ways of asking",
-    "Fixes in search, sync, the car picker and dark mode"
+    "2027 models from 34 makes, 17 new models and clearer model names",
+    "Year, date and time wheels no longer close the screen"
   ],
-  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.34.0"
+  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.34.1"
 }
