@@ -1,8 +1,8 @@
 {
- "version": "2026-12-14.0018",
- "rows": 19600,
+ "version": "2026-12-14.0023",
+ "rows": 19606,
  "hide": 14882,
- "bytes": 3649850,
- "sha256": "0ba5a662a40db753ed97643f9d2c6f7f0c0ac7098723a5c394a3ebe74fa6c02f",
+ "bytes": 3651117,
+ "sha256": "b95709de00bd8e244512e56ad94058067325990876d06f03c481d85edc71f326",
  "file": "cars/cars_market.json"
 }
