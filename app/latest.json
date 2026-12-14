@@ -1,14 +1,14 @@
 {
-  "versionCode": 64,
-  "versionName": "0.36.0",
+  "versionCode": 65,
+  "versionName": "0.37.0",
   "apkUrl": "",
   "sha256": "",
   "bytes": 0,
-  "headline": "A home screen with everything on it",
+  "headline": "Swipe gestures and a cleaner look",
   "notes": [
-    "Home, Work, Plan, Parking and recent places in one card",
-    "See when leaving later costs less in tolls",
-    "New hazard report signs"
+    "Open and close sheets and panels with a swipe",
+    "A flatter, cleaner look throughout",
+    "Full-colour speed limit above your speed"
   ],
-  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.36.0"
+  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.37.0"
 }
