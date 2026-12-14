@@ -1,14 +1,14 @@
 {
-  "versionCode": 63,
-  "versionName": "0.35.0",
+  "versionCode": 64,
+  "versionName": "0.36.0",
   "apkUrl": "",
   "sha256": "",
   "bytes": 0,
-  "headline": "A redesigned drive, map and search",
+  "headline": "A home screen with everything on it",
   "notes": [
-    "Rebuilt driving screen and a clearer route",
-    "Major landmarks first in search",
-    "Turn voice with the screen off"
+    "Home, Work, Plan, Parking and recent places in one card",
+    "See when leaving later costs less in tolls",
+    "New hazard report signs"
   ],
-  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.35.0"
+  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.36.0"
 }
