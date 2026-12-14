@@ -1,13 +1,14 @@
 {
-  "versionCode": 62,
-  "versionName": "0.34.1",
+  "versionCode": 63,
+  "versionName": "0.35.0",
   "apkUrl": "",
   "sha256": "",
   "bytes": 0,
-  "headline": "2027 cars and steadier wheels",
+  "headline": "A redesigned drive, map and search",
   "notes": [
-    "2027 models from 34 makes, 17 new models and clearer model names",
-    "Year, date and time wheels no longer close the screen"
+    "Rebuilt driving screen and a clearer route",
+    "Major landmarks first in search",
+    "Turn voice with the screen off"
   ],
-  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.34.1"
+  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.35.0"
 }
