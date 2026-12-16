@@ -1,13 +1,13 @@
 {
-  "versionCode": 73,
-  "versionName": "0.38.7",
+  "versionCode": 74,
+  "versionName": "0.39.0",
   "apkUrl": "",
   "sha256": "",
   "bytes": 0,
-  "headline": "A richer trip alert",
+  "headline": "Parking, tolls and a richer alert",
   "notes": [
-    "The route as a bar with slow stretches and toll gates",
-    "What comes next, what is ahead, time left and Share ETA"
+    "A running parking session with warnings before it ends",
+    "Avoid tolls closes every gate around your trip"
   ],
-  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.38.7"
+  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.39.0"
 }
