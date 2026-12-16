@@ -1,14 +1,14 @@
 {
-  "versionCode": 65,
-  "versionName": "0.37.0",
+  "versionCode": 66,
+  "versionName": "0.38.0",
   "apkUrl": "",
   "sha256": "",
   "bytes": 0,
-  "headline": "Swipe gestures and a cleaner look",
+  "headline": "Back swipe, a better trip alert and guide answers",
   "notes": [
-    "Open and close sheets and panels with a swipe",
-    "A flatter, cleaner look throughout",
-    "Full-colour speed limit above your speed"
+    "Swipe back and the screen underneath shows as you go",
+    "A trip alert with the next turn, time left, traffic and tolls",
+    "Guide search that understands everyday wording"
   ],
-  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.37.0"
+  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.38.0"
 }
