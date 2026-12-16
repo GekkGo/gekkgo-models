@@ -1,13 +1,13 @@
 {
-  "versionCode": 75,
-  "versionName": "0.39.1",
+  "versionCode": 76,
+  "versionName": "0.40.0",
   "apkUrl": "",
   "sha256": "",
   "bytes": 0,
-  "headline": "Back swipe on every screen",
+  "headline": "Rounder and steadier",
   "notes": [
-    "Swipe back and see the page you are returning to",
-    "The back button plays the same move"
+    "Rounder switches, fields and chips",
+    "Smoother swipes over the map"
   ],
-  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.39.1"
+  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.40.0"
 }
