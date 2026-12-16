@@ -1,13 +1,13 @@
 {
-  "versionCode": 74,
-  "versionName": "0.39.0",
+  "versionCode": 75,
+  "versionName": "0.39.1",
   "apkUrl": "",
   "sha256": "",
   "bytes": 0,
-  "headline": "Parking, tolls and a richer alert",
+  "headline": "Back swipe on every screen",
   "notes": [
-    "A running parking session with warnings before it ends",
-    "Avoid tolls closes every gate around your trip"
+    "Swipe back and see the page you are returning to",
+    "The back button plays the same move"
   ],
-  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.39.0"
+  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.39.1"
 }
