@@ -1,13 +1,13 @@
 {
-  "versionCode": 67,
-  "versionName": "0.38.1",
+  "versionCode": 68,
+  "versionName": "0.38.2",
   "apkUrl": "",
   "sha256": "",
   "bytes": 0,
-  "headline": "The route sets off the way you face",
+  "headline": "A shorter, clearer setup",
   "notes": [
-    "The app reads which way the phone faces as soon as it opens",
-    "When it cannot tell, it asks if you are facing the other way"
+    "Location, notifications and your car, one step each",
+    "Refusing a permission leaves the app working"
   ],
-  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.38.1"
+  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.38.2"
 }
