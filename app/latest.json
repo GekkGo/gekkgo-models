@@ -1,14 +1,13 @@
 {
-  "versionCode": 66,
-  "versionName": "0.38.0",
+  "versionCode": 67,
+  "versionName": "0.38.1",
   "apkUrl": "",
   "sha256": "",
   "bytes": 0,
-  "headline": "Back swipe, a better trip alert and guide answers",
+  "headline": "The route sets off the way you face",
   "notes": [
-    "Swipe back and the screen underneath shows as you go",
-    "A trip alert with the next turn, time left, traffic and tolls",
-    "Guide search that understands everyday wording"
+    "The app reads which way the phone faces as soon as it opens",
+    "When it cannot tell, it asks if you are facing the other way"
   ],
-  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.38.0"
+  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.38.1"
 }
