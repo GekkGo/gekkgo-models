@@ -1,13 +1,13 @@
 {
-  "versionCode": 72,
-  "versionName": "0.38.6",
+  "versionCode": 73,
+  "versionName": "0.38.7",
   "apkUrl": "",
   "sha256": "",
   "bytes": 0,
-  "headline": "Livelier trip bars and back swipe",
+  "headline": "A richer trip alert",
   "notes": [
-    "Tap the big figure in a trip bar to change what it shows",
-    "Back swipe in more places"
+    "The route as a bar with slow stretches and toll gates",
+    "What comes next, what is ahead, time left and Share ETA"
   ],
-  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.38.6"
+  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.38.7"
 }
