@@ -1,13 +1,12 @@
 {
-  "versionCode": 78,
-  "versionName": "0.42.0",
+  "versionCode": 79,
+  "versionName": "0.42.1",
   "apkUrl": "",
   "sha256": "",
   "bytes": 0,
-  "headline": "Back swipe that follows your finger",
+  "headline": "A lighter back swipe",
   "notes": [
-    "The pages move with your finger and hold where you hold",
-    "Nothing shows through the page you are leaving"
+    "Pages are not redrawn on every frame of a back swipe"
   ],
-  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.42.0"
+  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.42.1"
 }
