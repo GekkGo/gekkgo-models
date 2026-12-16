@@ -1,13 +1,13 @@
 {
-  "versionCode": 70,
-  "versionName": "0.38.4",
+  "versionCode": 71,
+  "versionName": "0.38.5",
   "apkUrl": "",
   "sha256": "",
   "bytes": 0,
-  "headline": "Ramadan tolls and closer limit estimates",
+  "headline": "A new Fuel tab",
   "notes": [
-    "Salik, Darb and parking hours follow Ramadan and holidays by the date",
-    "Closer estimated speed limits"
+    "This month's prices with the change from last month",
+    "Log a fill-up in seconds"
   ],
-  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.38.4"
+  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.38.5"
 }
