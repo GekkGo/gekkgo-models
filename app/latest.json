@@ -1,13 +1,13 @@
 {
-  "versionCode": 68,
-  "versionName": "0.38.2",
+  "versionCode": 69,
+  "versionName": "0.38.3",
   "apkUrl": "",
   "sha256": "",
   "bytes": 0,
-  "headline": "A shorter, clearer setup",
+  "headline": "A smoother driving view",
   "notes": [
-    "Location, notifications and your car, one step each",
-    "Refusing a permission leaves the app working"
+    "The arrow and camera glide through turns, roundabouts and tunnels",
+    "Navigate asks for location first when it is off"
   ],
-  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.38.2"
+  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.38.3"
 }
