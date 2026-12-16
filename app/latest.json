@@ -1,13 +1,13 @@
 {
-  "versionCode": 77,
-  "versionName": "0.41.0",
+  "versionCode": 78,
+  "versionName": "0.42.0",
   "apkUrl": "",
   "sha256": "",
   "bytes": 0,
-  "headline": "A truer arrow",
+  "headline": "Back swipe that follows your finger",
   "notes": [
-    "The arrow follows the phone's motion sensors between GPS fixes",
-    "It stops where the car stops"
+    "The pages move with your finger and hold where you hold",
+    "Nothing shows through the page you are leaving"
   ],
-  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.41.0"
+  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.42.0"
 }
