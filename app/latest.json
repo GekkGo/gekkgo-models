@@ -1,12 +1,12 @@
 {
-  "versionCode": 81,
-  "versionName": "0.42.3",
+  "versionCode": 82,
+  "versionName": "0.42.4",
   "apkUrl": "",
   "sha256": "",
   "bytes": 0,
-  "headline": "Cleaner pages and a steadier map",
+  "headline": "A back swipe in step with your finger",
   "notes": [
-    "Plain, solid pages with no grey blur, Google's map kept centred, and a steadier drive screen"
+    "Pages follow your finger every frame of a back swipe, and the app opens in one smooth move from the icon"
   ],
-  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.42.3"
+  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.42.4"
 }
