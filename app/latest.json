@@ -1,12 +1,12 @@
 {
-  "versionCode": 83,
-  "versionName": "0.42.5",
+  "versionCode": 84,
+  "versionName": "0.42.6",
   "apkUrl": "",
   "sha256": "",
   "bytes": 0,
-  "headline": "An arrow that stops with you",
+  "headline": "Back swipe as Android draws it, and reminders that open the right page",
   "notes": [
-    "The arrow stops when the car stops, back swipes slide off with no pause, and large text and Arabic phones read properly"
+    "The back swipe follows the look Android uses between its own apps, reminders open the page they are about, and sheets, the tab bar and page changes are cleaner"
   ],
-  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.42.5"
+  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.42.6"
 }
