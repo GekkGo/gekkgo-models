@@ -1,12 +1,12 @@
 {
-  "versionCode": 84,
-  "versionName": "0.42.6",
+  "versionCode": 85,
+  "versionName": "0.43.0",
   "apkUrl": "",
   "sha256": "",
   "bytes": 0,
-  "headline": "Back swipe as Android draws it, and reminders that open the right page",
+  "headline": "A new way in, parking history and answers from Ask Gekk",
   "notes": [
-    "The back swipe follows the look Android uses between its own apps, reminders open the page they are about, and sheets, the tab bar and page changes are cleaner"
+    "Light passes over Gekk and the logo opens onto your map, every paid parking stay is kept by month, and Ask Gekk answers how to do things"
   ],
-  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.42.6"
+  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.43.0"
 }
