@@ -1,12 +1,12 @@
 {
-  "versionCode": 85,
-  "versionName": "0.43.0",
+  "versionCode": 86,
+  "versionName": "0.44.0",
   "apkUrl": "",
   "sha256": "",
   "bytes": 0,
-  "headline": "A new way in, parking history and answers from Ask Gekk",
+  "headline": "Made for folding phones, with moving tab icons and a steadier launch",
   "notes": [
-    "Light passes over Gekk and the logo opens onto your map, every paid parking stay is kept by month, and Ask Gekk answers how to do things"
+    "Pages sit beside the map on unfolded phones and tablets, a drive carries on as you fold or turn the phone, the tab icons move, and the logo stays put as the app opens"
   ],
-  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.43.0"
+  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.44.0"
 }
