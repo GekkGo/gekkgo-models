@@ -1,12 +1,12 @@
 {
-  "versionCode": 89,
-  "versionName": "0.46.0",
+  "versionCode": 90,
+  "versionName": "0.47.0",
   "apkUrl": "",
   "sha256": "",
   "bytes": 0,
-  "headline": "Your usual drive, and why",
+  "headline": "Made for the fold",
   "notes": [
-    "Your usual drive one tap away, why a route was picked, why the arrival time moved, and live traffic checked on the way"
+    "A half folded dashboard, your next turn on the front screen, drag a place onto the map, and a sure start half folded"
   ],
-  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.46.0"
+  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.47.0"
 }
