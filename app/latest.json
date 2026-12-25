@@ -1,12 +1,12 @@
 {
-  "versionCode": 88,
-  "versionName": "0.45.1",
+  "versionCode": 89,
+  "versionName": "0.46.0",
   "apkUrl": "",
   "sha256": "",
   "bytes": 0,
-  "headline": "Road signs, a rebuilt arrow and more cameras",
+  "headline": "Your usual drive, and why",
   "notes": [
-    "A rebuilt driving arrow, UAE road signs, redesigned warnings, more cameras, new E64 and E84 limits and many fixes"
+    "Your usual drive one tap away, why a route was picked, why the arrival time moved, and live traffic checked on the way"
   ],
-  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.45.1"
+  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.46.0"
 }
