@@ -1,12 +1,12 @@
 {
-  "versionCode": 93,
-  "versionName": "0.50.0",
+  "versionCode": 94,
+  "versionName": "0.51.0",
   "apkUrl": "",
   "sha256": "",
   "bytes": 0,
-  "headline": "Cleaner pages and trip maps",
+  "headline": "A map that follows your fingers",
   "notes": [
-    "Pages change cleanly, a trip's map opens already framed with its route, and downloads have a new mark"
+    "Pinch zoom carries on after you let go, hold the map to drop a pin, and a still map rests to save battery"
   ],
-  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.50.0"
+  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.51.0"
 }
