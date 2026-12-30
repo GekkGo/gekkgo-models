@@ -4,9 +4,13 @@
   "apkUrl": "",
   "sha256": "f0e071bb6e7fc1309c5bf8e33621557632dfe976dc0905d2e78084aff6ba37e9",
   "bytes": 96206187,
-  "headline": "Clearer on the road",
+  "headline": "",
   "notes": [
-    "Quickest stop first, road names in English, offline areas that last, and GekkZero 0.3.0"
+    "The quickest petrol stops are listed first",
+    "Road names are shown in English",
+    "The drive screen says when the internet is off",
+    "Saved offline maps keep working after map updates",
+    "GekkZero 0.3.0"
   ],
   "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.56.0"
 }
