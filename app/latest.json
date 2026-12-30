@@ -1,12 +1,12 @@
 {
-  "versionCode": 98,
-  "versionName": "0.54.0",
+  "versionCode": 99,
+  "versionName": "0.55.0",
   "apkUrl": "",
-  "sha256": "",
-  "bytes": 0,
-  "headline": "Search, stops and offline maps",
+  "sha256": "2bd0e42dbfb711423e02c08d5e113e3d031edb25940d90ba74aad67d4e772a8f",
+  "bytes": 96065498,
+  "headline": "Updates, by name",
   "notes": [
-    "Clearer search, a new way to add a stop, offline areas, newer limits and tolls, and GekkZero 0.3.0"
+    "Says when the app or one of Gekk's packs has an update, keeps the old pack until the new one works, and GekkZero 0.3.0"
   ],
-  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.54.0"
+  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.55.0"
 }
