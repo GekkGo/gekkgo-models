@@ -1,12 +1,12 @@
 {
-  "versionCode": 99,
-  "versionName": "0.55.0",
+  "versionCode": 100,
+  "versionName": "0.56.0",
   "apkUrl": "",
-  "sha256": "2bd0e42dbfb711423e02c08d5e113e3d031edb25940d90ba74aad67d4e772a8f",
-  "bytes": 96065498,
-  "headline": "Updates, by name",
+  "sha256": "f0e071bb6e7fc1309c5bf8e33621557632dfe976dc0905d2e78084aff6ba37e9",
+  "bytes": 96206187,
+  "headline": "Clearer on the road",
   "notes": [
-    "Says when the app or one of Gekk's packs has an update, keeps the old pack until the new one works, and GekkZero 0.3.0"
+    "Quickest stop first, road names in English, offline areas that last, and GekkZero 0.3.0"
   ],
-  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.55.0"
+  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.56.0"
 }
