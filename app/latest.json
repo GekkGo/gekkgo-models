@@ -1,12 +1,12 @@
 {
-  "versionCode": 97,
-  "versionName": "0.53.0",
+  "versionCode": 98,
+  "versionName": "0.54.0",
   "apkUrl": "",
   "sha256": "",
   "bytes": 0,
-  "headline": "A clearer drive",
+  "headline": "Search, stops and offline maps",
   "notes": [
-    "A clearer drive screen, your true speed, calmer pages, leave-by times and GekkZero 0.3.0"
+    "Clearer search, a new way to add a stop, offline areas, newer limits and tolls, and GekkZero 0.3.0"
   ],
-  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.53.0"
+  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.54.0"
 }
