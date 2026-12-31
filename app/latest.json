@@ -1,14 +1,14 @@
 {
-  "versionCode": 101,
-  "versionName": "0.57.0",
+  "versionCode": 102,
+  "versionName": "0.58.0",
   "apkUrl": "",
-  "sha256": "d6d9e72d72e4f00c8995258158e42bb92418622ac6e6ff061057c6e80579cb24",
-  "bytes": 96206187,
+  "sha256": "b006c2738b49ba2f4f256edcd86302b4b868224b9b50a7ace482d14847252e93",
+  "bytes": 96222727,
   "headline": "",
   "notes": [
-    "Pop-ups, cards and warnings move with your finger",
-    "Pull the turn card down for directions",
-    "Drag Spending sideways to change month"
+    "Report one of Gekk's answers, or block someone in a convoy",
+    "Pack downloads run in the background and can be cancelled",
+    "Two-finger tap after a pinch and offline start fixed"
   ],
-  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.57.0"
+  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.58.0"
 }
