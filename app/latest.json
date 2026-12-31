@@ -1,14 +1,14 @@
 {
-  "versionCode": 102,
-  "versionName": "0.58.0",
+  "versionCode": 103,
+  "versionName": "0.59.0",
   "apkUrl": "",
-  "sha256": "b006c2738b49ba2f4f256edcd86302b4b868224b9b50a7ace482d14847252e93",
-  "bytes": 96222727,
+  "sha256": "3bf1aad6090875c69b7ba01f6a6e4cbc921731806b02603516138cf21943d0ae",
+  "bytes": 96223457,
   "headline": "",
   "notes": [
-    "Report one of Gekk's answers, or block someone in a convoy",
-    "Pack downloads run in the background and can be cancelled",
-    "Two-finger tap after a pinch and offline start fixed"
+    "Two-finger tap and one-finger zoom keep their spot",
+    "The Google Play version updates through Google Play",
+    "Less small print, and GekkZero 0.3.1"
   ],
-  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.58.0"
+  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.59.0"
 }
