@@ -1,14 +1,13 @@
 {
-  "versionCode": 103,
-  "versionName": "0.59.0",
+  "versionCode": 104,
+  "versionName": "0.60.0",
   "apkUrl": "",
-  "sha256": "3bf1aad6090875c69b7ba01f6a6e4cbc921731806b02603516138cf21943d0ae",
-  "bytes": 96223457,
-  "headline": "",
+  "sha256": "9c81bfa49baed1572fce96a25ac82b5e6ec3454fae1de26b7b93f8de728a1de0",
+  "bytes": 96256221,
+  "headline": "Backup and restore",
   "notes": [
-    "Two-finger tap and one-finger zoom keep their spot",
-    "The Google Play version updates through Google Play",
-    "Less small print, and GekkZero 0.3.1"
+    "Save your trips, places, cars and settings to one file, and restore it from Settings or during setup.",
+    "The Google Play version downloads packs and updates the car list by itself."
   ],
-  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.59.0"
+  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.60.0"
 }
