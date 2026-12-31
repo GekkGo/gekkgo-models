@@ -1,16 +1,14 @@
 {
-  "versionCode": 100,
-  "versionName": "0.56.0",
+  "versionCode": 101,
+  "versionName": "0.57.0",
   "apkUrl": "",
-  "sha256": "f0e071bb6e7fc1309c5bf8e33621557632dfe976dc0905d2e78084aff6ba37e9",
+  "sha256": "d6d9e72d72e4f00c8995258158e42bb92418622ac6e6ff061057c6e80579cb24",
   "bytes": 96206187,
   "headline": "",
   "notes": [
-    "The quickest petrol stops are listed first",
-    "Road names are shown in English",
-    "The drive screen says when the internet is off",
-    "Saved offline maps keep working after map updates",
-    "GekkZero 0.3.0"
+    "Pop-ups, cards and warnings move with your finger",
+    "Pull the turn card down for directions",
+    "Drag Spending sideways to change month"
   ],
-  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.56.0"
+  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.57.0"
 }
