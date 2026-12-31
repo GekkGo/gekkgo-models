@@ -1,20 +1,139 @@
 {
   "version": 1,
-  "month": "2026-12",
-  "updated": "2026-12-11",
+  "month": "2027-01",
+  "updated": "2027-01-01",
   "sources": [
     {
-      "name": "UAE Fuel Price Committee, December 2026 prices (announced 30 Nov 2026)",
+      "name": "UAE Fuel Price Committee, January 2027 prices (announced 31 Dec 2026)",
       "url": "",
-      "fetched": "2026-12-11"
+      "fetched": "2027-01-01"
     }
   ],
   "aed_per_litre": {
-    "S98": 3.28,
-    "S95": 3.16,
-    "E91": 3.09,
-    "DSL": 4.24
+    "S98": 3.07,
+    "S95": 2.95,
+    "E91": 2.88,
+    "DSL": 3.54
   },
+  "previous": [
+    {
+      "month": "2025-12",
+      "aed_per_litre": {
+        "S98": 2.7,
+        "S95": 2.58,
+        "E91": 2.51,
+        "DSL": 2.85
+      }
+    },
+    {
+      "month": "2026-01",
+      "aed_per_litre": {
+        "S98": 2.53,
+        "S95": 2.42,
+        "E91": 2.34,
+        "DSL": 2.55
+      }
+    },
+    {
+      "month": "2026-02",
+      "aed_per_litre": {
+        "S98": 2.45,
+        "S95": 2.33,
+        "E91": 2.26,
+        "DSL": 2.52
+      }
+    },
+    {
+      "month": "2026-03",
+      "aed_per_litre": {
+        "S98": 2.59,
+        "S95": 2.48,
+        "E91": 2.4,
+        "DSL": 2.72
+      }
+    },
+    {
+      "month": "2026-04",
+      "aed_per_litre": {
+        "S98": 3.39,
+        "S95": 3.28,
+        "E91": 3.2,
+        "DSL": 4.69
+      }
+    },
+    {
+      "month": "2026-05",
+      "aed_per_litre": {
+        "S98": 3.66,
+        "S95": 3.55,
+        "E91": 3.48,
+        "DSL": 4.69
+      }
+    },
+    {
+      "month": "2026-06",
+      "aed_per_litre": {
+        "S98": 3.95,
+        "S95": 3.83,
+        "E91": 3.76,
+        "DSL": 4.33
+      }
+    },
+    {
+      "month": "2026-07",
+      "aed_per_litre": {
+        "S98": 3.4,
+        "S95": 3.29,
+        "E91": 3.21,
+        "DSL": 3.6
+      }
+    },
+    {
+      "month": "2026-08",
+      "aed_per_litre": {
+        "S98": 3.6,
+        "S95": 3.49,
+        "E91": 3.41,
+        "DSL": 3.8
+      }
+    },
+    {
+      "month": "2026-09",
+      "aed_per_litre": {
+        "S98": 3.8,
+        "S95": 3.69,
+        "E91": 3.61,
+        "DSL": 4.3
+      }
+    },
+    {
+      "month": "2026-10",
+      "aed_per_litre": {
+        "S98": 4.4,
+        "S95": 4.28,
+        "E91": 4.21,
+        "DSL": 4.8
+      }
+    },
+    {
+      "month": "2026-11",
+      "aed_per_litre": {
+        "S98": 4.16,
+        "S95": 4.04,
+        "E91": 3.97,
+        "DSL": 4.75
+      }
+    },
+    {
+      "month": "2026-12",
+      "aed_per_litre": {
+        "S98": 3.28,
+        "S95": 3.16,
+        "E91": 3.09,
+        "DSL": 4.24
+      }
+    }
+  ],
   "aed_per_kwh": null,
   "verified": true,
   "ev_note": "EV charging price not set: PLACEHOLDER. Public charging tariffs vary by operator."
