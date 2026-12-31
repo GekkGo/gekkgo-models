@@ -1,13 +1,13 @@
 {
-  "versionCode": 104,
-  "versionName": "0.60.0",
+  "versionCode": 105,
+  "versionName": "0.61.0",
   "apkUrl": "",
-  "sha256": "9c81bfa49baed1572fce96a25ac82b5e6ec3454fae1de26b7b93f8de728a1de0",
-  "bytes": 96256221,
-  "headline": "Backup and restore",
+  "sha256": "e1c32aa0ec82c64c7d5d4bf334864e98786049ec7e9ebe701d7887cb45d0296c",
+  "bytes": 96272609,
+  "headline": "Choose what to back up",
   "notes": [
-    "Save your trips, places, cars and settings to one file, and restore it from Settings or during setup.",
-    "The Google Play version downloads packs and updates the car list by itself."
+    "Choose what goes into a backup, and what comes back when you restore.",
+    "Messages and pop-ups are black and white, and there are fewer of them."
   ],
-  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.60.0"
+  "pageUrl": "https://github.com/GekkGo/gekkgo-android/releases/tag/v0.61.0"
 }
